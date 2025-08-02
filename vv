@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Friendship Day</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-image: url('https://images.unsplash.com/photo-1594484208284-d24aee30efb5');
+      background-size: cover;
+      background-position: center;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      text-align: center;
+    }
+    .container {
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 50px 20px;
+      min-height: 100vh;
+    }
+    h1 {
+      font-size: 50px;
+      font-weight: bold;
+      color: #ffcc00;
+      text-shadow: 2px 2px 4px #000;
+    }
+    h2 {
+      font-size: 30px;
+      margin-top: 20px;
+      font-weight: bold;
+      color: #00ffff;
+    }
+    .quotes {
+      margin-top: 40px;
+      font-size: 22px;
+      line-height: 1.6;
+      font-style: italic;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .footer {
+      margin-top: 50px;
+      font-size: 18px;
+      color: #ff99ff;
+    }
+    .photo-section {
+      margin-top: 40px;
+    }
+    .photo-section img {
+      width: 300px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px #fff;
+    }
+    .caption {
+      margin-top: 15px;
+      font-size: 20px;
+      font-weight: bold;
+      color: #ffccff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>💖 Happy Friendship Day Dear Bestie (jaan)💖</h1>
+    <h2>From: Vinod<br>To: Kaniz Fatma (Beauty)</h2>
+
+    <div class="photo-section">
+      <a href="https://ibb.co/S4vSPjp5"><img src="https://i.ibb.co/4nNk7qxK/Whats-App-Image-2025-08-02-at-22-53-13.jpg" alt="Whats-App-Image-2025-08-02-at-22-53-13" border="0"></a>
+      <div class="caption">📸 Memorial Moment</div>
+    </div>
+
+    <div class="quotes">
+      <p>🌟 "True friendship isn’t about being inseparable, it’s about being separated and nothing changes."</p>
+      <p>🌟 "A friend is someone who understands your past, believes in your future, and accepts you just the way you are."</p>
+      <p>🌟 "Friendship is the only cement that will ever hold the world together." – Woodrow Wilson</p>
+      <p>🌟 "In the cookie of life, friends are the chocolate chips!" 🍪</p>
+    </div>
+
+    <div class="footer">
+      💐 Wishing you a day full of smiles, laughter, and sweet memories! 💐<br>
+      — Your Bestfriend, Vinod
+    </div>
+  </div>
+</body>
+</html>
